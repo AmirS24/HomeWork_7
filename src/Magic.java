@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+public class Magic extends Hero
+        implements HavingSuperAbility {
 
-public class Magic {
+    @Override
+    public void applySuperAbility() {
+        super.applySuperAbility();
+        System.out.println("Magic применил огненный шар");
+    }
 }

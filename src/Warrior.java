@@ -1,4 +1,8 @@
-package PACKAGE_NAME;
-
-public class Warrior {
+public class Warrior extends Hero
+        implements HavingSuperAbility {
+    @Override
+    public void applySuperAbility() {
+        super.applySuperAbility();
+        System.out.println("Warrior применил супер Удар");
+    }
 }

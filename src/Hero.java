@@ -1,4 +1,11 @@
-package PACKAGE_NAME;
+public abstract class Hero
+        implements HavingSuperAbility {
+    int healthHero;
+    int damageHero;
+    String superAttack;
 
-public class Hero {
+    @Override
+    public void applySuperAbility() {
+
+    }
 }
